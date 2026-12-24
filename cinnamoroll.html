@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#fff7fb">
+    <title>Cinnamoroll ♡</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css?v=18">
+</head>
+<body class="character-page">
+    <span class="sparkle-page sparkle-page-one" aria-hidden="true">✦</span>
+    <span class="sparkle-page sparkle-page-two" aria-hidden="true">♡</span>
+    <span class="sparkle-page sparkle-page-three" aria-hidden="true">✧</span>
+    <span class="sparkle-page sparkle-page-four" aria-hidden="true">✦</span>
+    <span class="sparkle-page sparkle-page-five" aria-hidden="true">♡</span>
+    <span class="sparkle-page sparkle-page-six" aria-hidden="true">✧</span>
+    <span class="sparkle-page sparkle-page-seven" aria-hidden="true">✦</span>
+    <span class="sparkle-page sparkle-page-eight" aria-hidden="true">♡</span>
+    <span class="sparkle-page sparkle-page-nine" aria-hidden="true">✧</span>
+    <span class="sparkle-page sparkle-page-ten" aria-hidden="true">✦</span>
+    <span class="sparkle-page sparkle-page-eleven" aria-hidden="true">♡</span>
+    <span class="sparkle-page sparkle-page-twelve" aria-hidden="true">✧</span>
+    <main class="page-shell">
+        <header class="page-topbar">
+            <a class="site-mark" href="index.html">Un rinconcito bonito ♡</a>
+            <a class="back-link" href="index.html">← Volver al inicio</a>
+        </header>
+        <article class="character-layout">
+            <div class="portrait-placeholder">
+                <img src="IMGS/Cinnamoroll2.jpg" alt="Cinnamoroll" onerror="this.style.display='none'">
+            </div>
+            <section class="character-copy">
+                <p class="eyebrow">UN PERSONAJE MUY ESPECIAL</p>
+                <h1><span></span>TKM Gepsy<br>Cinnamoroll✦</h1>
+                <div class="text-box">
+                    <p><strong>✦</strong>BUENO GEPSY EN ESTA PARTE TE QUIERO DECIR Q ME CAES SUPER BIEN, 
+                        cuestión esq no solo es por eso si no que también en estos días q nos hemos conocido q hemos
+                         hablado de todo jajaja no hemos tirado de todo asta machetes me doy cuenta q la vdd eres y una
+                          gran persona jajaj y me vas a decir este we ya se va poner sentimental pero me vale, la vdd si te quiero
+                          un buen la vdd por ser mi mjr amiga es chivo jsjs q la verdad aguanta todas mis estupideces la vdd asta nuestras 
+                          esquisos y las veses q peleamos ajajaj todo eso me caes super bien y bueno también que te quiero decir q
+                           nunca cambies oeeee te conocí así y la vdd t queiro así no dejes de ser esa amiguita q se le pelan los 
+                           cables cuando nos peleamos vlooo así q esoo</p>
+                   
+                </div>
+                <div class="text-box"> 
+                    <p><strong>✧</strong>También vllooo recordarte q me caes super mal y para su suerte se los seguire recordando en todas las páginas vloo jsjs tkm</p></div>
+                <p class="character-signoff">Esta página está hecha con mucho cariño ♡</p>
+            </section>
+        </article>
+    </main>
+    <script>
+        document.querySelectorAll('a[href="index.html"]').forEach((link) => {
+            link.addEventListener('click', (event) => {
+                if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+                event.preventDefault();
+                document.body.classList.add('is-leaving');
+                window.setTimeout(() => { window.location.href = link.href; }, 480);
+            });
+        });
+    </script>
+</body>
+</html>

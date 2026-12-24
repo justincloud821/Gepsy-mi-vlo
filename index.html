@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#fff7fb">
+    <meta name="description" content="">
+    <title>Gepsy ✦</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css?v=19">
+</head>
+<body class="home">
+    <main class="home-scene" id="home-content">
+        <span class="sparkle sparkle-one" aria-hidden="true">✦</span>
+        <span class="sparkle sparkle-two" aria-hidden="true">✧</span>
+        <span class="sparkle sparkle-three" aria-hidden="true">♡</span>
+        <span class="sparkle sparkle-four" aria-hidden="true">✦</span>
+        <span class="sparkle sparkle-five" aria-hidden="true">♡</span>
+        <span class="sparkle sparkle-six" aria-hidden="true">✧</span>
+        <span class="sparkle sparkle-seven" aria-hidden="true">✦</span>
+        <span class="sparkle sparkle-eight" aria-hidden="true">♡</span>
+        <span class="sparkle sparkle-nine" aria-hidden="true">✧</span>
+        <span class="sparkle sparkle-ten" aria-hidden="true">✦</span>
+        <span class="sparkle sparkle-eleven" aria-hidden="true">♡</span>
+        <span class="sparkle sparkle-twelve" aria-hidden="true">✧</span>
+
+        <section class="welcome-card" aria-labelledby="welcome-title">
+            <p class="eyebrow">UN REGALITO PARA GEPSY</p>
+            <h1 id="welcome-title">FELIZ NAVIDAD<br><span>VLOSITO</span></h1>
+            <p class="welcome-copy">Antes que elijas cual leer te digo que esta echo con mucho cariño
+                 todo, que tambie es la continuacion de las cartitas y que tambien eres una gran amiga
+                  y decearte una feliz navidad Gepsy </p>
+            <p class="welcome-note">Elige a tu favorito♡</p>
+            <button class="preview-button" id="new-page-button" type="button">Otra sorpresa · 1 de enero de 2027 ♡</button>
+            <span class="card-flower" aria-hidden="true">✿</span>
+        </section>
+
+        <nav class="character-cloud" aria-label="Conoce a cada personaje">
+            <a class="character-card card-cinnamoroll" href="cinnamoroll.html">
+                <span class="image-placeholder">
+                    <img src="IMGS/Cinnamoroll.jpg" alt="Cinnamoroll" onerror="this.style.display='none'">
+                    <span><br></span>
+                </span>
+                <span class="character-name">Cinnamoroll</span>
+            </a>
+            <a class="character-card card-snoopy" href="snoopy.html">
+                <span class="image-placeholder">
+                    <img src="IMGS/Snoopy.jpg" alt="Snoopy" onerror="this.style.display='none'">
+                    <span><br></span>
+                </span>
+                <span class="character-name">Snoopy</span>
+            </a>
+            <a class="character-card card-usagi" href="usagi.html">
+                <span class="image-placeholder">
+                    <img src="IMGS/Usagi.jpg" alt="Usagi" onerror="this.style.display='none'">
+                    <span><br></span>
+                </span>
+                <span class="character-name">Usagi</span>
+            </a>
+            <a class="character-card card-momonga" href="momonga.html">
+                <span class="image-placeholder">
+                    <img src="IMGS/Momonga.jpg" alt="Momonga" onerror="this.style.display='none'">
+                    <span><br></span>
+                </span>
+                <span class="character-name">Momonga</span>
+            </a>
+            <a class="character-card card-hachiware" href="hachiware.html">
+                <span class="image-placeholder">
+                    <img src="IMGS/Hachiware.jpg" alt="Hachiware" onerror="this.style.display='none'">
+                    <span><br></span>
+                </span>
+                <span class="character-name">Hachiware</span>
+            </a>
+            <a class="character-card card-pompompurin" href="pompompurin.html">
+                <span class="image-placeholder">
+                    <img src="IMGS/Pompompurin.jpg" alt="Pompompurin" onerror="this.style.display='none'">
+                    <span><br></span>
+                </span>
+                <span class="character-name">Pompompurin</span>
+            </a>
+        </nav>
+        <p class="home-footer">hecho con cariño <span aria-hidden="true">♡</span></p>
+    </main>
+    <section class="lock-screen" id="lock-screen" role="dialog" aria-modal="true" aria-labelledby="lock-title">
+        <div class="lock-panel">
+            <div class="lock-heart" aria-hidden="true">
+                <span class="lock-shackle"></span>
+                <span class="lock-body"><span class="lock-keyhole">♡</span></span>
+            </div>
+            <p class="lock-eyebrow">UNA SORPRESA PARA GEPSY</p>
+            <h2 id="lock-title">La carta todavía está cerrada</h2>
+            <p class="lock-copy">Disponible el 24 de diciembre a las 23:30 (hora de Argentina)</p>
+            <div class="countdown" aria-live="polite">
+                <div><strong id="count-days">00</strong><span>Días</span></div>
+                <div><strong id="count-hours">00</strong><span>Horas</span></div>
+                <div><strong id="count-minutes">00</strong><span>Min</span></div>
+                <div><strong id="count-seconds">00</strong><span>Seg</span></div>
+            </div>
+            <button class="unlock-button" id="unlock-button" type="button" hidden>Entrar a la carta ♡</button>
+        </div>
+    </section>
+    <section class="lock-screen" id="new-page-gate" role="dialog" aria-modal="true" aria-labelledby="new-page-gate-title" hidden>
+        <div class="lock-panel">
+            <div class="lock-heart" aria-hidden="true">
+                <span class="lock-shackle"></span>
+                <span class="lock-body"><span class="lock-keyhole">♡</span></span>
+            </div>
+            <p class="lock-eyebrow">UNA NUEVA SORPRESA PARA GEPSY</p>
+            <h2 id="new-page-gate-title">La sorpresa todavía está cerrada</h2>
+            <p class="lock-copy" id="new-page-gate-copy">Disponible el 1 de enero de 2027 (Argentina)</p>
+            <div class="countdown" id="new-page-gate-countdown" aria-live="polite">
+                <div><strong id="new-page-gate-days">00</strong><span>Días</span></div>
+                <div><strong id="new-page-gate-hours">00</strong><span>Horas</span></div>
+                <div><strong id="new-page-gate-minutes">00</strong><span>Min</span></div>
+                <div><strong id="new-page-gate-seconds">00</strong><span>Seg</span></div>
+            </div>
+            <button class="unlock-button" id="new-page-gate-enter" type="button" hidden>Entrar a la sorpresa ♡</button>
+            <button class="preview-button" id="new-page-gate-close" type="button">Volver al inicio</button>
+        </div>
+    </section>
+    <script>
+        const unlockAt = Date.UTC(2026, 11, 25, 2, 30, 0);
+        const lockScreen = document.getElementById('lock-screen');
+        const unlockButton = document.getElementById('unlock-button');
+        const lockTitle = document.getElementById('lock-title');
+        const lockCopy = document.querySelector('#lock-screen .lock-copy');
+        const lockCountdown = document.querySelector('#lock-screen .countdown');
+        const homeContent = document.getElementById('home-content');
+        const newPageButton = document.getElementById('new-page-button');
+        const newPageGate = document.getElementById('new-page-gate');
+        const newPageGateTitle = document.getElementById('new-page-gate-title');
+        const newPageGateCopy = document.getElementById('new-page-gate-copy');
+        const newPageGateCountdown = document.getElementById('new-page-gate-countdown');
+        const newPageGateEnter = document.getElementById('new-page-gate-enter');
+        const newPageGateClose = document.getElementById('new-page-gate-close');
+        const newPageUnlockAt = Date.UTC(2027, 0, 1, 3, 0, 0);
+        let lockInterval;
+
+        homeContent.inert = true;
+
+        function updateLock() {
+            const remaining = unlockAt - Date.now();
+            if (remaining <= 0) {
+                unlockButton.hidden = false;
+                lockTitle.textContent = 'La carta ya está disponible';
+                lockCopy.textContent = 'Ya puedes abrir tu carta.';
+                lockCountdown.hidden = true;
+                return;
+            }
+
+            unlockButton.hidden = true;
+            lockTitle.textContent = 'La carta todavía está cerrada';
+            lockCountdown.hidden = false;
+            lockCountdown.classList.remove('countdown-ready');
+            lockCopy.textContent = 'Disponible el 24 de diciembre a las 23:30 (hora de Argentina)';
+            const totalSeconds = Math.floor(remaining / 1000);
+            const days = Math.floor(totalSeconds / 86400);
+            const hours = Math.floor((totalSeconds % 86400) / 3600);
+            const minutes = Math.floor((totalSeconds % 3600) / 60);
+            const seconds = totalSeconds % 60;
+
+            document.getElementById('count-days').textContent = String(days).padStart(2, '0');
+            document.getElementById('count-hours').textContent = String(hours).padStart(2, '0');
+            document.getElementById('count-minutes').textContent = String(minutes).padStart(2, '0');
+            document.getElementById('count-seconds').textContent = String(seconds).padStart(2, '0');
+        }
+
+        function openHome() {
+            window.clearInterval(lockInterval);
+            lockScreen.classList.add('is-opening');
+            homeContent.inert = false;
+            window.setTimeout(() => lockScreen.remove(), 620);
+        }
+
+        unlockButton.addEventListener('click', () => {
+            if (Date.now() < unlockAt) return;
+            openHome();
+        });
+
+        function updateNewPageGate() {
+            const remaining = newPageUnlockAt - Date.now();
+            if (remaining <= 0) {
+                newPageGateEnter.hidden = false;
+                newPageGateTitle.textContent = 'La sorpresa ya está disponible';
+                newPageGateCopy.textContent = 'Ya puedes abrir esta sorpresa.';
+                newPageGateCountdown.hidden = true;
+                return;
+            }
+
+            newPageGateEnter.hidden = true;
+            newPageGateTitle.textContent = 'La sorpresa todavía está cerrada';
+            newPageGateCountdown.hidden = false;
+            newPageGateCountdown.classList.remove('countdown-ready');
+            newPageGateCopy.textContent = 'Disponible el 1 de enero de 2027 (Argentina)';
+            const totalSeconds = Math.floor(remaining / 1000);
+            document.getElementById('new-page-gate-days').textContent = String(Math.floor(totalSeconds / 86400)).padStart(2, '0');
+            document.getElementById('new-page-gate-hours').textContent = String(Math.floor((totalSeconds % 86400) / 3600)).padStart(2, '0');
+            document.getElementById('new-page-gate-minutes').textContent = String(Math.floor((totalSeconds % 3600) / 60)).padStart(2, '0');
+            document.getElementById('new-page-gate-seconds').textContent = String(totalSeconds % 60).padStart(2, '0');
+        }
+
+        newPageButton.addEventListener('click', () => {
+            if (Date.now() >= newPageUnlockAt) {
+                window.location.href = 'sorpresa-2027.html';
+                return;
+            }
+            updateNewPageGate();
+            homeContent.inert = true;
+            newPageGate.hidden = false;
+            newPageGateClose.focus();
+        });
+
+        newPageGateClose.addEventListener('click', () => {
+            newPageGate.hidden = true;
+            homeContent.inert = false;
+            newPageButton.focus();
+        });
+
+        newPageGateEnter.addEventListener('click', () => {
+            if (Date.now() < newPageUnlockAt) return;
+            window.location.href = 'sorpresa-2027.html';
+        });
+
+        window.setInterval(updateNewPageGate, 1000);
+
+        updateLock();
+        lockInterval = window.setInterval(updateLock, 1000);
+
+        document.querySelectorAll('.character-card[href$=".html"]').forEach((link) => {
+            link.addEventListener('click', (event) => {
+                if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+                event.preventDefault();
+                document.body.classList.add('is-leaving');
+                window.setTimeout(() => { window.location.href = link.href; }, 480);
+            });
+        });
+    </script>
+</body>
+</html>

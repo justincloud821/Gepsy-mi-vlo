@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#fff7fb">
+    <meta name="description" content="Una sorpresa especial disponible el 1 de enero de 2027.">
+    <title>Una sorpresa nueva ✦</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css?v=19">
+</head>
+<body class="character-page">
+    <span class="sparkle-page sparkle-page-one" aria-hidden="true">✦</span>
+    <span class="sparkle-page sparkle-page-two" aria-hidden="true">♡</span>
+    <span class="sparkle-page sparkle-page-three" aria-hidden="true">✧</span>
+    <span class="sparkle-page sparkle-page-four" aria-hidden="true">✦</span>
+    <span class="sparkle-page sparkle-page-five" aria-hidden="true">♡</span>
+    <span class="sparkle-page sparkle-page-six" aria-hidden="true">✧</span>
+    <span class="sparkle-page sparkle-page-seven" aria-hidden="true">✦</span>
+    <span class="sparkle-page sparkle-page-eight" aria-hidden="true">♡</span>
+    <span class="sparkle-page sparkle-page-nine" aria-hidden="true">✧</span>
+    <span class="sparkle-page sparkle-page-ten" aria-hidden="true">✦</span>
+    <span class="sparkle-page sparkle-page-eleven" aria-hidden="true">♡</span>
+    <span class="sparkle-page sparkle-page-twelve" aria-hidden="true">✧</span>
+
+    <main class="page-shell" id="new-page-content" inert>
+        <header class="page-topbar">
+            <a class="site-mark" href="index.html">Un rinconcito bonito ♡</a>
+            <a class="back-link" href="index.html">← Volver al inicio</a>
+        </header>
+        <article class="character-layout surprise-layout">
+            <section class="character-copy">
+                <p class="eyebrow">UNA NUEVA SORPRESA</p>
+                <h1>Feliz año nuevo<br><span>Gepsy ♡</span></h1>
+                <div class="text-box">
+                    <p>Este espacio queda reservado para una sorpresa especial. ♡</p>
+                </div>
+            </section>
+        </article>
+    </main>
+
+    <section class="lock-screen" id="new-page-lock" role="dialog" aria-modal="true" aria-labelledby="new-page-lock-title">
+        <div class="lock-panel">
+            <div class="lock-heart" aria-hidden="true">
+                <span class="lock-shackle"></span>
+                <span class="lock-body"><span class="lock-keyhole">♡</span></span>
+            </div>
+            <p class="lock-eyebrow">UNA SORPRESA PARA GEPSY</p>
+            <h2 id="new-page-lock-title">Esta página todavía está cerrada</h2>
+            <p class="lock-copy" id="new-page-lock-copy">Disponible el 1 de enero de 2027 (Argentina)</p>
+            <div class="countdown" id="new-page-countdown" aria-live="polite">
+                <div><strong id="new-page-days">00</strong><span>Días</span></div>
+                <div><strong id="new-page-hours">00</strong><span>Horas</span></div>
+                <div><strong id="new-page-minutes">00</strong><span>Min</span></div>
+                <div><strong id="new-page-seconds">00</strong><span>Seg</span></div>
+            </div>
+            <button class="unlock-button" id="new-page-unlock" type="button" hidden>Entrar a la sorpresa ♡</button>
+        </div>
+    </section>
+
+    <script>
+        const newPageUnlockAt = Date.UTC(2027, 0, 1, 3, 0, 0);
+        const newPageContent = document.getElementById('new-page-content');
+        const newPageLock = document.getElementById('new-page-lock');
+        const newPageUnlock = document.getElementById('new-page-unlock');
+        const newPageLockTitle = document.getElementById('new-page-lock-title');
+        const newPageCountdown = document.getElementById('new-page-countdown');
+        const newPageLockCopy = document.getElementById('new-page-lock-copy');
+
+        function updateNewPageLock() {
+            const remaining = newPageUnlockAt - Date.now();
+            if (remaining <= 0) {
+                newPageUnlock.hidden = false;
+                newPageLockTitle.textContent = 'Esta sorpresa ya está disponible';
+                newPageLockCopy.textContent = 'Ya puedes abrir esta sorpresa.';
+                newPageCountdown.hidden = true;
+                return;
+            }
+
+            newPageUnlock.hidden = true;
+            newPageLockTitle.textContent = 'Esta página todavía está cerrada';
+            newPageCountdown.hidden = false;
+            newPageLockCopy.textContent = 'Disponible el 1 de enero de 2027 (Argentina)';
+            const totalSeconds = Math.floor(remaining / 1000);
+            document.getElementById('new-page-days').textContent = String(Math.floor(totalSeconds / 86400)).padStart(2, '0');
+            document.getElementById('new-page-hours').textContent = String(Math.floor((totalSeconds % 86400) / 3600)).padStart(2, '0');
+            document.getElementById('new-page-minutes').textContent = String(Math.floor((totalSeconds % 3600) / 60)).padStart(2, '0');
+            document.getElementById('new-page-seconds').textContent = String(totalSeconds % 60).padStart(2, '0');
+        }
+
+        newPageUnlock.addEventListener('click', () => {
+            if (Date.now() < newPageUnlockAt) return;
+            newPageContent.inert = false;
+            newPageLock.classList.add('is-opening');
+            window.setTimeout(() => newPageLock.remove(), 620);
+        });
+
+        updateNewPageLock();
+        window.setInterval(updateNewPageLock, 1000);
+    </script>
+</body>
+</html>
