@@ -121,69 +121,8 @@
 
 
 
-<section class="lock-screen" id="new-page-lock" role="dialog" aria-modal="true" aria-labelledby="new-page-lock-title">
-        <div class="lock-panel">
-            <div class="lock-heart" aria-hidden="true">
-                <span class="lock-shackle"></span>
-                <span class="lock-body"><span class="lock-keyhole">♡</span></span>
-            </div>
-            <p class="lock-eyebrow">UNA SORPRESA PARA GEPSY</p>
-            <h2 id="new-page-lock-title">Esta página todavía está cerrada</h2>
-            <p class="lock-copy" id="new-page-lock-copy">Disponible el 1 de enero de 2027 (Argentina)</p>
-            <div class="countdown" id="new-page-countdown" aria-live="polite">
-                <div><strong id="new-page-days">00</strong><span>Días</span></div>
-                <div><strong id="new-page-hours">00</strong><span>Horas</span></div>
-                <div><strong id="new-page-minutes">00</strong><span>Min</span></div>
-                <div><strong id="new-page-seconds">00</strong><span>Seg</span></div>
-            </div>
-            <button class="unlock-button" id="new-page-unlock" type="button" hidden>Entrar a la sorpresa ♡</button>
-        </div>
-</section>
 
-
-
-
-
-<script>
-        const newPageUnlockAt = Date.UTC(2027, 0, 1, 3, 0, 0);
-        const newPageContent = document.getElementById('new-page-content');
-        const newPageLock = document.getElementById('new-page-lock');
-        const newPageUnlock = document.getElementById('new-page-unlock');
-        const newPageLockTitle = document.getElementById('new-page-lock-title');
-        const newPageCountdown = document.getElementById('new-page-countdown');
-        const newPageLockCopy = document.getElementById('new-page-lock-copy');
-
-        function updateNewPageLock() {
-            const remaining = newPageUnlockAt - Date.now();
-            if (remaining <= 0) {
-                newPageUnlock.hidden = false;
-                newPageLockTitle.textContent = 'Esta sorpresa ya está disponible';
-                newPageLockCopy.textContent = 'Ya puedes abrir esta sorpresa.';
-                newPageCountdown.hidden = true;
-                return;
-            }
-
-            newPageUnlock.hidden = true;
-            newPageLockTitle.textContent = 'Esta página todavía está cerrada';
-            newPageCountdown.hidden = false;
-            newPageLockCopy.textContent = 'Disponible el 1 de enero de 2027 (Argentina)';
-            const totalSeconds = Math.floor(remaining / 1000);
-            document.getElementById('new-page-days').textContent = String(Math.floor(totalSeconds / 86400)).padStart(2, '0');
-            document.getElementById('new-page-hours').textContent = String(Math.floor((totalSeconds % 86400) / 3600)).padStart(2, '0');
-            document.getElementById('new-page-minutes').textContent = String(Math.floor((totalSeconds % 3600) / 60)).padStart(2, '0');
-            document.getElementById('new-page-seconds').textContent = String(totalSeconds % 60).padStart(2, '0');
-        }
-
-        newPageUnlock.addEventListener('click', () => {
-            if (Date.now() < newPageUnlockAt) return;
-            newPageContent.inert = false;
-            newPageLock.classList.add('is-opening');
-            window.setTimeout(() => newPageLock.remove(), 620);
-        });
-
-        updateNewPageLock();
-        window.setInterval(updateNewPageLock, 1000);
-    </script>
+    
     
 
 
